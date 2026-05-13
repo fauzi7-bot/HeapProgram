@@ -1,14 +1,3 @@
-"""
-Program Struktur Data Heap (Min-Heap & Max-Heap)
-Fitur:
-  1. Tambah data (id, nama) ke min-heap dan max-heap
-  2. Tampilkan ascending menggunakan Min-Heap
-  3. Tampilkan descending menggunakan Max-Heap
-  4. Hapus data dari min-heap
-  5. Hapus data dari max-heap
-  6. Data awal 100 record dari file Excel
-"""
-
 import heapq
 import copy
 
